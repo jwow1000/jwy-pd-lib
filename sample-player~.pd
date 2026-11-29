@@ -40,8 +40,8 @@
 #X obj 232 258 == 0;
 #X obj 81 201 i 0;
 #X obj 330 210 i 1;
-#X obj 49 288 array-player~ \$0 \$1 \$2 \$3;
-#X obj 421 288 array-player~ \$0 \$1 \$2 \$3;
+#X obj 49 288 array-player2~ \$0 \$1 \$2 \$3;
+#X obj 421 288 array-player2~ \$0 \$1 \$2 \$3;
 #X connect 0 0 5 0;
 #X connect 5 0 6 0;
 #X connect 6 0 7 0;
